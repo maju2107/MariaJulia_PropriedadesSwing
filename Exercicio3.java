@@ -5,7 +5,7 @@ public class Exercicio3 {
 
     public static void main (String[] args) {
           // Criação do frame (janela)
-        JFrame frame = new JFrame("Exercício 2");
+        JFrame frame = new JFrame("Exercício 3");
         frame.setSize(400,300);
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE); // fechar e não continuar processando
         frame.setLocationRelativeTo(null); // centralizar
