@@ -36,21 +36,21 @@ public class Exercicio2 {
         JPanel aba3 = new JPanel();
         aba3.setBackground(Color.GREEN);
 
-        JTextArea textoLongo = new JTextArea(20,40);
+        JTextArea textoLongo = new JTextArea(20,40); // criando a TextArea
         textoLongo.setText("Digite sua dúvidas aqui...");
-        textoLongo.setFont(new java.awt.Font("Times New Roman",java.awt.Font.PLAIN, 12));
+        textoLongo.setFont(new java.awt.Font("Times New Roman",java.awt.Font.PLAIN, 12)); // definir a fonte 
         textoLongo.setLineWrap(true); // quebra de linha automática
         textoLongo.setWrapStyleWord(true); // quebra palavra por palavra ao invés de caracter
 
-        JScrollPane scroll = new JScrollPane(textoLongo);
-        scroll.setVerticalScrollBarPolicy(JScrollPane.VERTICAL_SCROLLBAR_ALWAYS);
+        JScrollPane scroll = new JScrollPane(textoLongo);  // Usa-se o ScrollPane pois o TextArea não tem rolagem automática por padrão, além disso como vai ser uma área de multilinhas é interessante colocar uma barra de rolagem para melhor experiência do usuário
+        scroll.setVerticalScrollBarPolicy(JScrollPane.VERTICAL_SCROLLBAR_ALWAYS);   // estabelecer que scroll vai ser apenas verticalmente
         scroll.setHorizontalScrollBarPolicy(JScrollPane.HORIZONTAL_SCROLLBAR_NEVER);
         aba3.add(scroll);
 
         ImageIcon ajuda = new ImageIcon("./assets/ajuda.png");
         painelAbas.addTab("Ajuda", ajuda, aba3, "Essa é a Aba de Ajuda");
        
-        frame.add(painelAbas);
+        frame.add(painelAbas); // add o conjunto de abas ao frame
 
         frame.setVisible(true); // torna a janela visível
     }
